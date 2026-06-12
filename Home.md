@@ -35,8 +35,3 @@
 ### Reference
 
 * BAAI/IndustryCorpus2_Classifier: https://huggingface.co/BAAI/IndustryCorpus2_Classifier
-
-
-
-Tech Stack
-table
