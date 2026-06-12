@@ -1,6 +1,3 @@
-Welcome to the Xtock-Xignal wiki!
-
-
 ## XTock-Xignal Implementation
 
 ### Frontend
@@ -38,6 +35,7 @@ Welcome to the Xtock-Xignal wiki!
 ### Reference
 
 * BAAI/IndustryCorpus2_Classifier: https://huggingface.co/BAAI/IndustryCorpus2_Classifier
+
 
 
 Tech Stack
