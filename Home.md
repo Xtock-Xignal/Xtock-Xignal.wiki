@@ -2,7 +2,7 @@
 
 http://xtock-xignal.kro.kr/
 
-AI-powered financial learning and stock simulation platform designed for beginner investors interested in global stock markets.
+AI-powered financial learning and stock simulation platform designed for beginner investors.
 
 ## Why Xtock-Xignal?
 News + Education + Simulation in One Platform
