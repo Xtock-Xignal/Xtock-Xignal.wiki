@@ -1,8 +1,8 @@
 ## Prerequisites
 * Docker
 * Docker Compose
-* Google Gemini API Key
-* Finnhub API Key (Optional)
+* Google Gemini API Key ([Get API Key](https://aistudio.google.com/app/apikey))
+* Finnhub API Key (Optional, [Get API Key](https://finnhub.io/register))
 
 ## Environment Configuration
 * **Root Environment Variables**
@@ -15,6 +15,7 @@ GOOGLE_API_KEY=your_gemini_api_key
 * **Backend Environment Variables**
 ```bash
 cp backend/.env.example backend/.env
+# When running with Docker Compose, the default configuration works without additional changes.
 ```
 
 ## Run
@@ -28,7 +29,6 @@ docker compose up -d --build
 | MongoDB     | localhost:27017                                |
 
 ## Verify Installation
-After all containers are running:
 
 (1) Open the frontend at `http://localhost:3000`
 
