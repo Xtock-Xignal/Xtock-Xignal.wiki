@@ -1,5 +1,3 @@
-## Xtock-Xignal Implementation
-
 ### Frontend
 
 * **User-Friendly Interface (React)**  
